@@ -1,0 +1,24 @@
+{
+ "bg": "#fbf1e2",
+ "bg_top": "#fdf6ea",
+ "bg_bottom": "#f7e9d5",
+ "panel": "#fffbf4",
+ "ink": "#43301f",
+ "ink_soft": "#8a6a52",
+ "line": "#e9d8bf",
+ "shadow": "#c9a87c",
+ "accents": {
+  "bell": "#cf5f3a",
+  "bulb": "#e8a33a",
+  "lock": "#8a6b4a",
+  "thermo": "#d8604a",
+  "music": "#b06a8e",
+  "camera": "#4d7f96",
+  "wifi": "#6f9f68",
+  "calendar": "#c98b2e",
+  "heart": "#d5536a",
+  "trash": "#96705a",
+  "cloud": "#5f9aa8",
+  "timer": "#d98a3f"
+ }
+}

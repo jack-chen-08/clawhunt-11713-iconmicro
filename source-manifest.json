@@ -1,0 +1,363 @@
+{
+ "schema": "clawhunt-b1-manifest/1",
+ "task_id": "11713",
+ "title": "图标微交互实验室 · 栖光智居快捷控制图标",
+ "file_count": 70,
+ "total_bytes": 1875107,
+ "self_ref_exempt": [
+  "source-manifest.json",
+  "evidence/verify_sources.txt"
+ ],
+ "files": [
+  {
+   "path": "01_requirement/原始需求.md",
+   "bytes": 4279,
+   "sha256": "3e04fcfe538f5f8d7f50e4f61bfad56ac763a5da973d11d73a70c79927d5a829"
+  },
+  {
+   "path": "02_inputs/REPRO.md",
+   "bytes": 1334,
+   "sha256": "0d1b848a9455ef5771a0e4f95766e92bdf3639f0df3e72c7e86277a65db1c1c3"
+  },
+  {
+   "path": "02_inputs/palette.json",
+   "bytes": 455,
+   "sha256": "20986b99007fc54e3424f92dfa70e4e5ea191327df624615d9be425025d1e946"
+  },
+  {
+   "path": "02_inputs/scene.json",
+   "bytes": 8654,
+   "sha256": "e9b0f123e39cf060e0171e496e3a225b3a81c2e40b0478596563bdcc8294deed"
+  },
+  {
+   "path": "02_inputs/tools/gen_frames.py",
+   "bytes": 2600,
+   "sha256": "f9144460a6df8e330b861ea239fe844fc418320e635d166dea3688c7dc6fd3b1"
+  },
+  {
+   "path": "02_inputs/tools/gen_inputs.py",
+   "bytes": 11711,
+   "sha256": "b0eca7bfc7c668be339de7d9ff0f54a8eec84cc45d48341e6ce5aa9363c38458"
+  },
+  {
+   "path": "02_inputs/参考图/01_静止_idle.png",
+   "bytes": 167831,
+   "sha256": "252401a72aa9e660ce1cabd7c25ba2c9bf5abeecb3b5237763cea40850297843"
+  },
+  {
+   "path": "02_inputs/参考图/02_悬停描线.png",
+   "bytes": 171168,
+   "sha256": "7d6cc3da3b813ba7311bcb0e431cec86b1f94f66ae178852cb1a2975b72c77f6"
+  },
+  {
+   "path": "02_inputs/参考图/03_按下回弹与涟漪.png",
+   "bytes": 176590,
+   "sha256": "ef43e259793fd815967dca0261eb84653c4074e27a9991f82c6b9719f228352a"
+  },
+  {
+   "path": "02_inputs/参考图/04_点亮与爆发.png",
+   "bytes": 172333,
+   "sha256": "1e428df2ba69b99a9086fdc0122b9bdff15df84a06864ac996d27bcfa6a365e3"
+  },
+  {
+   "path": "02_inputs/设计稿_图标微交互.md",
+   "bytes": 6212,
+   "sha256": "b8a2346adef40095f3e6d9cb109a685854c5ffd88b0be4d8d88574ea2e1c77c7"
+  },
+  {
+   "path": "03_reference/BUILD.md",
+   "bytes": 2249,
+   "sha256": "92872cef07a576d37bdcae6edbd1bc4dc12d1c87825af618b404bd15e37223ac"
+  },
+  {
+   "path": "03_reference/index.html",
+   "bytes": 1372,
+   "sha256": "0a57c969b0ac8a0384a441fed7db4efeeb478031798fbd4f9ae55a3e6babf7ff"
+  },
+  {
+   "path": "03_reference/src/app.js",
+   "bytes": 16431,
+   "sha256": "4ad81d897cac701ee3e47dca8c1d5811db683f7c89b29c0dcf8c650838cbd64d"
+  },
+  {
+   "path": "03_reference/src/data.js",
+   "bytes": 8764,
+   "sha256": "8f449dab5dd3607a74f632195f63e76fc94546f3031045f59743784f5d30c4de"
+  },
+  {
+   "path": "03_reference/src/styles.css",
+   "bytes": 3287,
+   "sha256": "f14d12d7e1832492fb075fb5055948c25ff0aa8c9d3ee4cc7239d748ac26f301"
+  },
+  {
+   "path": "04_rubric/rubric.md",
+   "bytes": 5851,
+   "sha256": "0a0fcbdb3ffebd086aa47ef9a09c230473c94c7474fd729d6be12df70bab21c9"
+  },
+  {
+   "path": "04_rubric/verifier.py",
+   "bytes": 31090,
+   "sha256": "3b44f5c8caeb8a3afbc27f479c3c025ca452b864678f5ab4ec89d8ad47a9138a"
+  },
+  {
+   "path": "05_license/LICENSE",
+   "bytes": 1472,
+   "sha256": "d49b658fc58d2647b4505fbbcbc8a6220a635c0ca7d1a79aadf5bde4c7d223fc"
+  },
+  {
+   "path": "05_license/来源说明.md",
+   "bytes": 2050,
+   "sha256": "7503600fb16f283e811ddee9a184fda506a575a4148e8face7a730526d79dfc1"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3628,
+   "sha256": "d7817191e7b03224c728758002eda679782908691ae53e7fd479ece48949ecf8"
+  },
+  {
+   "path": "RUN_LOG.md",
+   "bytes": 3459,
+   "sha256": "1a68374deef0c5628f9eea186285673633cca7e5aee1b54c7eaf3ce2d28835f3"
+  },
+  {
+   "path": "evidence/four_state_matrix.txt",
+   "bytes": 1301,
+   "sha256": "db0720da2c8f12de3f41f3c42251f1aebdf8f6d9ba22683d192cd5cd2e605ff8"
+  },
+  {
+   "path": "evidence/run_evidence.sh",
+   "bytes": 2768,
+   "sha256": "fc4bd39c90de0ff15a0a382a662dbcbb8f93d4b064a4ebd7bfb64c42c9e385e4"
+  },
+  {
+   "path": "evidence/shots/page_03_reference.png",
+   "bytes": 167831,
+   "sha256": "252401a72aa9e660ce1cabd7c25ba2c9bf5abeecb3b5237763cea40850297843"
+  },
+  {
+   "path": "evidence/shots/state_01_idle.png",
+   "bytes": 167831,
+   "sha256": "252401a72aa9e660ce1cabd7c25ba2c9bf5abeecb3b5237763cea40850297843"
+  },
+  {
+   "path": "evidence/shots/state_02_hover.png",
+   "bytes": 171168,
+   "sha256": "7d6cc3da3b813ba7311bcb0e431cec86b1f94f66ae178852cb1a2975b72c77f6"
+  },
+  {
+   "path": "evidence/shots/state_03_press.png",
+   "bytes": 176590,
+   "sha256": "ef43e259793fd815967dca0261eb84653c4074e27a9991f82c6b9719f228352a"
+  },
+  {
+   "path": "evidence/shots/state_04_toggle.png",
+   "bytes": 172333,
+   "sha256": "1e428df2ba69b99a9086fdc0122b9bdff15df84a06864ac996d27bcfa6a365e3"
+  },
+  {
+   "path": "evidence/verify_03_reference.txt",
+   "bytes": 4584,
+   "sha256": "f28d4965d726f24ce388690db092ef8fa5398eb30cc858fbed7ebd925c328538"
+  },
+  {
+   "path": "evidence/verify_mutant_m1.txt",
+   "bytes": 4726,
+   "sha256": "d96f0359ad9fbafaa18bdda4c89f8674874c0ee38b3cd230bf7403c3dcdb437b"
+  },
+  {
+   "path": "evidence/verify_mutant_m2.txt",
+   "bytes": 4582,
+   "sha256": "24cbf89088a7c8b6dc3f376dbaa9ccaa92e43511fda284c50db0133b361a5ffa"
+  },
+  {
+   "path": "evidence/verify_mutant_m3.txt",
+   "bytes": 4606,
+   "sha256": "4f3f8a5d2f1a477e1209fa044a7372cea32821b108a2e4f383c8a98947803460"
+  },
+  {
+   "path": "evidence/verify_mutant_m4.txt",
+   "bytes": 4604,
+   "sha256": "25cfc24f2c03ce8d99d8c263263d11e52d4fb26e0f363c7db2361b4ed3aa532a"
+  },
+  {
+   "path": "evidence/verify_starter.txt",
+   "bytes": 5159,
+   "sha256": "bbf031dcac67a4c73b44958477b9a1b1efb6c7f020aa0828af5443180877b143"
+  },
+  {
+   "path": "evidence/verify_variants_alt1.txt",
+   "bytes": 4585,
+   "sha256": "354a4342b0766c2d56bbd7b98fc963f4faf0981eb0f9dd42974c8d4a78bc066d"
+  },
+  {
+   "path": "mutants/README.md",
+   "bytes": 1001,
+   "sha256": "ad613ae243ffc51575dd5280c23229642eb7f6fc38f80e8874b87acc871b150c"
+  },
+  {
+   "path": "mutants/build_mutants.py",
+   "bytes": 2778,
+   "sha256": "0dd33b2b1c2d84d039fadce3205da355b11eb54fa09eca03e70cbc4183a7b52e"
+  },
+  {
+   "path": "mutants/m1_按下缩放改线性/MUTANT.md",
+   "bytes": 206,
+   "sha256": "3261be22d06767e38e8bc2adfa33146da7531fe45002e7d8197ba7a85ea2192a"
+  },
+  {
+   "path": "mutants/m1_按下缩放改线性/index.html",
+   "bytes": 1372,
+   "sha256": "0a57c969b0ac8a0384a441fed7db4efeeb478031798fbd4f9ae55a3e6babf7ff"
+  },
+  {
+   "path": "mutants/m1_按下缩放改线性/src/app.js",
+   "bytes": 16349,
+   "sha256": "b13273f24627d8bdd5397073654434dbaa360b83d01412b242ce669c18110ce0"
+  },
+  {
+   "path": "mutants/m1_按下缩放改线性/src/data.js",
+   "bytes": 8764,
+   "sha256": "8f449dab5dd3607a74f632195f63e76fc94546f3031045f59743784f5d30c4de"
+  },
+  {
+   "path": "mutants/m1_按下缩放改线性/src/styles.css",
+   "bytes": 3287,
+   "sha256": "f14d12d7e1832492fb075fb5055948c25ff0aa8c9d3ee4cc7239d748ac26f301"
+  },
+  {
+   "path": "mutants/m2_涟漪半径恒零/MUTANT.md",
+   "bytes": 125,
+   "sha256": "a8572bdbbd036962c2504cbda4d8b36d190e7e9224b7dbcfa9c094abf559c167"
+  },
+  {
+   "path": "mutants/m2_涟漪半径恒零/index.html",
+   "bytes": 1372,
+   "sha256": "0a57c969b0ac8a0384a441fed7db4efeeb478031798fbd4f9ae55a3e6babf7ff"
+  },
+  {
+   "path": "mutants/m2_涟漪半径恒零/src/app.js",
+   "bytes": 16417,
+   "sha256": "50162c784d935ec63441859fec052b69ca64551d8ee3b0a6257e17558ae670eb"
+  },
+  {
+   "path": "mutants/m2_涟漪半径恒零/src/data.js",
+   "bytes": 8764,
+   "sha256": "8f449dab5dd3607a74f632195f63e76fc94546f3031045f59743784f5d30c4de"
+  },
+  {
+   "path": "mutants/m2_涟漪半径恒零/src/styles.css",
+   "bytes": 3287,
+   "sha256": "f14d12d7e1832492fb075fb5055948c25ff0aa8c9d3ee4cc7239d748ac26f301"
+  },
+  {
+   "path": "mutants/m3_减弱动态开关失效/MUTANT.md",
+   "bytes": 123,
+   "sha256": "c273be2823b2e6b4ba5b7ee2d356e4f77fe8e046aac0a34307bbbad545584ee1"
+  },
+  {
+   "path": "mutants/m3_减弱动态开关失效/index.html",
+   "bytes": 1372,
+   "sha256": "0a57c969b0ac8a0384a441fed7db4efeeb478031798fbd4f9ae55a3e6babf7ff"
+  },
+  {
+   "path": "mutants/m3_减弱动态开关失效/src/app.js",
+   "bytes": 16433,
+   "sha256": "b47cced1c4b19bb4535f4555aa58758285ac07ff4785ae4fe8bd86cef2c68351"
+  },
+  {
+   "path": "mutants/m3_减弱动态开关失效/src/data.js",
+   "bytes": 8764,
+   "sha256": "8f449dab5dd3607a74f632195f63e76fc94546f3031045f59743784f5d30c4de"
+  },
+  {
+   "path": "mutants/m3_减弱动态开关失效/src/styles.css",
+   "bytes": 3287,
+   "sha256": "f14d12d7e1832492fb075fb5055948c25ff0aa8c9d3ee4cc7239d748ac26f301"
+  },
+  {
+   "path": "mutants/m4_方向键导航失效/MUTANT.md",
+   "bytes": 548,
+   "sha256": "64b2a95078a90e4bf870181f632ec0850646a6424162a75a7e0e1941708ef4cb"
+  },
+  {
+   "path": "mutants/m4_方向键导航失效/index.html",
+   "bytes": 1372,
+   "sha256": "0a57c969b0ac8a0384a441fed7db4efeeb478031798fbd4f9ae55a3e6babf7ff"
+  },
+  {
+   "path": "mutants/m4_方向键导航失效/src/app.js",
+   "bytes": 16313,
+   "sha256": "d5000bc29c537798f31b04659effe9fd2e4194746d613409166232a59c15a00f"
+  },
+  {
+   "path": "mutants/m4_方向键导航失效/src/data.js",
+   "bytes": 8764,
+   "sha256": "8f449dab5dd3607a74f632195f63e76fc94546f3031045f59743784f5d30c4de"
+  },
+  {
+   "path": "mutants/m4_方向键导航失效/src/styles.css",
+   "bytes": 3287,
+   "sha256": "f14d12d7e1832492fb075fb5055948c25ff0aa8c9d3ee4cc7239d748ac26f301"
+  },
+  {
+   "path": "mutants/mutants.json",
+   "bytes": 1074,
+   "sha256": "44955bf5209ea9ac66e4b7cd4f8d942d3ae3b9732e1264eee04b2dad91dd5c94"
+  },
+  {
+   "path": "starter/STARTER.md",
+   "bytes": 1351,
+   "sha256": "647d6c4915ec88f13a325e42cfb5cd7d9d7acb3d9d2d82b60f79d2dc8933fdd7"
+  },
+  {
+   "path": "starter/index.html",
+   "bytes": 1372,
+   "sha256": "0a57c969b0ac8a0384a441fed7db4efeeb478031798fbd4f9ae55a3e6babf7ff"
+  },
+  {
+   "path": "starter/src/app.js",
+   "bytes": 5722,
+   "sha256": "4a0ab3a1ca0105ca890b2e044664ff51f326a9e9e03244a5ee5453f03525d92d"
+  },
+  {
+   "path": "starter/src/data.js",
+   "bytes": 8764,
+   "sha256": "8f449dab5dd3607a74f632195f63e76fc94546f3031045f59743784f5d30c4de"
+  },
+  {
+   "path": "starter/src/styles.css",
+   "bytes": 3287,
+   "sha256": "f14d12d7e1832492fb075fb5055948c25ff0aa8c9d3ee4cc7239d748ac26f301"
+  },
+  {
+   "path": "variants/alt1/VARIANT.md",
+   "bytes": 1033,
+   "sha256": "39d3200402c6043ca74bf8bb556a2ca17d4a1d96e2cae1cbc3606a4d67904afd"
+  },
+  {
+   "path": "variants/alt1/index.html",
+   "bytes": 1372,
+   "sha256": "0a57c969b0ac8a0384a441fed7db4efeeb478031798fbd4f9ae55a3e6babf7ff"
+  },
+  {
+   "path": "variants/alt1/src/app.js",
+   "bytes": 14527,
+   "sha256": "ab6317650490bb9dec4e9454c52be71c8484607549351aa079b937665affc4ff"
+  },
+  {
+   "path": "variants/alt1/src/data.js",
+   "bytes": 8764,
+   "sha256": "8f449dab5dd3607a74f632195f63e76fc94546f3031045f59743784f5d30c4de"
+  },
+  {
+   "path": "variants/alt1/src/styles.css",
+   "bytes": 3287,
+   "sha256": "f14d12d7e1832492fb075fb5055948c25ff0aa8c9d3ee4cc7239d748ac26f301"
+  },
+  {
+   "path": "verify_sources.py",
+   "bytes": 5081,
+   "sha256": "0397df6ba58398c198a061a1b45a40235999d4c3bef1f15eff02ce02a6089919"
+  }
+ ]
+}

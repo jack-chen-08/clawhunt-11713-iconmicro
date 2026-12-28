@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>图标微交互实验室 · 栖光智居</title>
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <header class="top">
+    <h1>图标微交互实验室</h1>
+    <p class="sub">栖光智居 · 快捷控制图标 12 枚 · 悬停描线 / 按下回弹 / 点亮爆发</p>
+  </header>
+
+  <main id="grid" class="grid" role="group" aria-label="图标微交互网格"></main>
+
+  <footer class="hud">
+    <span class="hud-count" data-testid="hud-count">已点亮 0 / 12</span>
+    <span class="hud-focus" data-testid="hud-focus">聚焦：—</span>
+    <span class="hud-btns">
+      <button type="button" class="chip" data-testid="speed-05" aria-pressed="false">0.5×</button>
+      <button type="button" class="chip" data-testid="speed-1" aria-pressed="true">1×</button>
+      <button type="button" class="chip" data-testid="speed-2" aria-pressed="false">2×</button>
+      <button type="button" class="chip" data-testid="btn-motion" aria-pressed="false">减弱动态</button>
+      <button type="button" class="chip" data-testid="btn-reset">重置</button>
+    </span>
+    <span class="sr" data-testid="hud-live" role="status" aria-live="polite"></span>
+  </footer>
+</div>
+<script src="src/data.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
